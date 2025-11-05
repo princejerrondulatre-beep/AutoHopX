@@ -1,0 +1,2 @@
+# AutoHopX
+Auto Jump
